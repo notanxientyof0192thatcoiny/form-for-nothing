@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Log In</h2>
+        <form id="loginform">
+            <div class="row">
+                <label for="username">Username</label>
+                <br>
+                <input type="text" name="" id="username" required placeholder="enter username">
+            </div>
+            <div class="row">
+                <label for="password">Password</label>
+                <br>
+                <input type="password" name="" id="password" required placeholder="enter password">
+                <span class="toggle" onclick="togglePassword()">
+                    <img id="eyesIcon" src="show-removebg-preview.png" alt="show" width="20px">
+                </span>
+            </div>
+
+            <div class="row">
+                <button type="Submit">Log In</button>
+            </div>
+
+            <div class="row">
+                No Account? <spam><a href="a">Sign Up</a></spam>
+            </div>
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
